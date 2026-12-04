@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Boutique Location | LuxuryMing</title>
+  <meta name="description" content="Visit the LuxuryMing flagship showroom in Makati or message our private jewelry concierge." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand-logo silver-cursive">LuxuryMing</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Jewelry</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><button class="cart-trigger">Bag (<span class="cart-count">0</span>)</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="section-title">
+      <span class="silver-cursive">Private Concierge</span>
+      <h1>Visit or Message LuxuryMing</h1>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2.5rem;align-items:start;">
+      <form class="luxury-form" id="contactForm" style="margin:0;max-width:100%;">
+        <h3 style="margin-bottom:1rem;">Send an Inquiry</h3>
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" required placeholder="Your Name" />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" required placeholder="you@example.com" />
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <select>
+            <option>Bespoke Jewelry Order</option>
+            <option>GCash Payment Verification</option>
+            <option>Private Showroom Appointment</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="4" required placeholder="How may our concierge assist you?"></textarea>
+        </div>
+        <button type="submit" class="btn-silver" style="width:100%;">Send Message</button>
+        <p id="contactStatus" style="margin-top:0.8rem;color:#fff;"></p>
+      </form>
+
+      <div>
+        <h3 style="margin-bottom:0.8rem;">Flagship Showroom</h3>
+        <p style="margin-bottom:1rem;">Greenbelt 5, Ayala Center, Makati City, Metro Manila, Philippines<br />Open Daily: 10:00 AM – 9:00 PM</p>
+        <iframe
+          class="map-frame"
+          title="LuxuryMing Makati Showroom Map"
+          src="https://www.google.com/maps?q=Greenbelt+5+Makati+Philippines&output=embed"
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span class="brand-logo silver-cursive">LuxuryMing</span>
+    <div class="social-links">
+      <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+    </div>
+    <p>© 2026 LuxuryMing Jewelry PH. All Rights Reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

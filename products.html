@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jewelry Collection | LuxuryMing Philippines</title>
+  <meta name="description" content="Shop LuxuryMing rings, earrings, necklaces, and bracelets in PHP with secure GCash QR payment." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand-logo silver-cursive">LuxuryMing</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Jewelry</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button class="cart-trigger">Bag (<span class="cart-count">0</span>)</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="section-title">
+      <span class="silver-cursive">The Atelier Vault</span>
+      <h1>Fine Jewelry Collection</h1>
+    </div>
+
+    <div class="filter-bar">
+      <button class="btn-outline filter-btn active" data-category="All">All Pieces</button>
+      <button class="btn-outline filter-btn" data-category="Rings">Rings</button>
+      <button class="btn-outline filter-btn" data-category="Earrings">Earrings</button>
+      <button class="btn-outline filter-btn" data-category="Necklaces">Necklaces</button>
+      <button class="btn-outline filter-btn" data-category="Bracelets">Bracelets</button>
+    </div>
+
+    <div class="product-grid" id="catalogProducts"></div>
+
+    <section style="margin-top:5rem;">
+      <div class="section-title">
+        <span class="silver-cursive">Share Your Experience</span>
+        <h2>Client Reviews & Testimonials</h2>
+      </div>
+      <div class="reviews-grid" id="reviewsContainer"></div>
+
+      <form class="luxury-form" id="reviewForm">
+        <h3 style="margin-bottom:1rem;text-align:center;">Leave a Verified Review</h3>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="revName" required placeholder="e.g. Camille R." />
+        </div>
+        <div class="form-group">
+          <label>Jewelry Piece Purchased</label>
+          <input type="text" id="revItem" required placeholder="e.g. Celestia Solitaire Ring" />
+        </div>
+        <div class="form-group">
+          <label>Rating</label>
+          <select id="revRating">
+            <option value="5">★★★★★ (5/5)</option>
+            <option value="4">★★★★☆ (4/5)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Review</label>
+          <textarea id="revComment" rows="3" required placeholder="Share how your LuxuryMing piece shines..."></textarea>
+        </div>
+        <button type="submit" class="btn-silver" style="width:100%;">Submit Review</button>
+        <p id="reviewStatus" style="margin-top:0.8rem;text-align:center;color:#fff;"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <span class="brand-logo silver-cursive">LuxuryMing</span>
+    <p>© 2026 LuxuryMing Jewelry PH. All Rights Reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
